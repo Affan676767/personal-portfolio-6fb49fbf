@@ -20,8 +20,8 @@ const PROJECTS = [
     desc: "Analyses student performance data, including averages, topper identification, and subject-wise insights.",
     note: "Reported accuracy: 95%",
     tags: ["Python", "Pandas", "NumPy"],
-    code: "", // TODO: add GitHub URL
-    demo: "",
+    code: "https://github.com/Affan676767/student-marks-analyzer",
+    demo: "https://affan676767.github.io/student-marks-analyzer/",
   },
   {
     title: "Personal Portfolio Website",
