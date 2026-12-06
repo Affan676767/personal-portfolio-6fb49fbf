@@ -10,8 +10,8 @@ import { createFileRoute } from "@tanstack/react-router";
  */
 
 const SOCIALS = [
-  { label: "GitHub", href: "#" }, // TODO: replace with your GitHub URL
-  { label: "LinkedIn", href: "#" }, // TODO: replace with your LinkedIn URL
+  { label: "GitHub", href: "https://github.com/Affan676767" },
+  { label: "LinkedIn", href: "https://www.linkedin.com/in/mohammed-affan-a092b3411" },
 ];
 
 const PROJECTS = [
@@ -224,7 +224,7 @@ function Index() {
               <ul className="socials">
                 {SOCIALS.map((s) => (
                   <li key={s.label}>
-                    {s.href === "#" ? <span className="pending">{s.label} — link coming soon</span> : <a href={s.href}>{s.label} ↗</a>}
+                    {s.href === "#" ? <span className="pending">{s.label} — link coming soon</span> : <a href={s.href} target="_blank" rel="noopener noreferrer">{s.label} —{"\u00a0"}{s.href}</a>}
                   </li>
                 ))}
               </ul>
