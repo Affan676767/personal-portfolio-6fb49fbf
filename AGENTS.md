@@ -28,3 +28,7 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+- Home page is static markup + CSS only (no state/handlers); the user asked for an HTML/CSS-only site.
+- Social/project links and résumé path are edited in the constants at the top of src/routes/index.tsx; resume goes in public/resume.pdf.
