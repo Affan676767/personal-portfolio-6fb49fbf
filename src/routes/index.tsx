@@ -94,7 +94,7 @@ function Index() {
           <div className="cta reveal d4">
             <a href="#projects" className="btn btn-primary">Explore My Work</a>
             <a href="#contact" className="btn btn-ghost">Contact Me</a>
-            <a href="/resume.pdf" download className="btn btn-link">Download Resume ↓</a>
+            <a href="/resume.pdf" download="Shaik_Mohammed_Affan_Resume.pdf" className="btn btn-link">Download Resume ↓</a>
           </div>
           <p className="mono loc reveal d4">◉ Tirupati, Andhra Pradesh, India</p>
           <div className="term glass reveal d3" aria-hidden="true">
