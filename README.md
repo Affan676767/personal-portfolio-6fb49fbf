@@ -24,11 +24,18 @@ Click the link above to explore my portfolio directly — no GitHub account is n
 
 I'm Shaik Mohammed Affan, a BCA Computer Science student in Tirupati, Andhra Pradesh, India. My interests include Python, data analysis, and artificial intelligence / machine learning. I enjoy working with data and building practical solutions.
 
+## 🧪 My Projects
+
+| Project | Live Demo | Source Code |
+| --- | --- | --- |
+| Student Marks Analysis System | [Open the demo](https://affan676767.github.io/student-marks-analyzer/) | [GitHub](https://github.com/Affan676767/student-marks-analyzer) |
+| Personal Portfolio Website | [Open the demo](https://affan676767.lovable.app) | [GitHub](https://github.com/Affan676767/personal-portfolio-6fb49fbf) |
+
 ## ✨ Inside the Portfolio
 
 - **About & Skills** — my background, programming skills, and tools.
 - **Experience** — AI/ML internships at Doneswari Technologies LLP and Innodatatics.
-- **Projects** — Student Marks Analysis System and my personal portfolio website.
+- **Projects** — [Student Marks Analysis System](https://affan676767.github.io/student-marks-analyzer/) and my personal portfolio website.
 - **Education** — BCA Computer Science, Sri Vidhyanikethan Degree College / Mohan Babu University.
 - **Certifications & Achievement** — virtual internships and science fair recognition.
 - **Résumé** — a downloadable PDF from the website.

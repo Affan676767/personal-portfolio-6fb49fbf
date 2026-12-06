@@ -5,3 +5,4 @@
 - [x] "Personal Portfolio Website" card points to the new site (https://affan676767.lovable.app)
 - [x] Make the GitHub repository public — verified the repo page opens without signing in
 - [x] Add the missing code link for the Student Marks Analysis System project
+- [ ] Add the Student Marks Analysis link to the GitHub README
