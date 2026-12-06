@@ -48,6 +48,10 @@ export const Route = createFileRoute("/")({
     meta: [
       { title: "Shaik Mohammed Affan — BCA Student | Python, Data Analysis, AI/ML" },
       { name: "description", content: "Portfolio of Shaik Mohammed Affan, final-year BCA Computer Science student in Tirupati focused on Python, data analysis and AI/ML." },
+      { property: "og:title", content: "Shaik Mohammed Affan — BCA Student | Python, Data Analysis, AI/ML" },
+      { property: "og:description", content: "Final-year BCA Computer Science student in Tirupati. Python, data analysis and AI/ML projects, internships and achievements." },
+      { property: "og:type", content: "profile" },
+      { name: "twitter:card", content: "summary" },
     ],
   }),
   component: Index,
