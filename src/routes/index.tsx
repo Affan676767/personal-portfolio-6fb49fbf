@@ -29,7 +29,7 @@ const PROJECTS = [
     note: "",
     tags: ["HTML", "CSS"],
     code: "", // TODO: add GitHub URL
-    demo: "", // TODO: add live URL
+    demo: "https://navy-glow-creative-portfolio.lovable.app/",
   },
 ];
 
@@ -167,8 +167,8 @@ function Index() {
                 {p.note && <p className="mono note">{p.note}</p>}
                 <ul className="chips">{p.tags.map((t) => <li key={t}>{t}</li>)}</ul>
                 <div className="proj-links">
-                  {p.code ? <a href={p.code}>View code →</a> : <span className="pending">Code link coming soon</span>}
-                  {p.demo && <a href={p.demo}>Live site →</a>}
+                  {p.code ? <a href={p.code}>View code →</a> : null}
+                  {p.demo && <a href={p.demo} target="_blank" rel="noopener noreferrer">{p.demo}</a>}
                 </div>
               </article>
             ))}
@@ -230,11 +230,11 @@ function Index() {
               </ul>
             </div>
             <form className="card glass form reveal d1" aria-describedby="form-note" action="mailto:affanmohammad7744@gmail.com" method="post" encType="text/plain">
-              <p id="form-note" className="mono form-note">Form preview — sending isn't connected yet. Please use “Email me”.</p>
-              <label>Name<input name="name" type="text" autoComplete="name" disabled /></label>
-              <label>Email<input name="email" type="email" autoComplete="email" disabled /></label>
-              <label>Message<textarea name="message" rows={4} disabled /></label>
-              <button type="submit" className="btn btn-ghost" disabled>Send (not connected)</button>
+              <p id="form-note" className="mono form-note">Send opens your email app with the message filled in.</p>
+              <label>Name<input name="name" type="text" autoComplete="name" required /></label>
+              <label>Email<input name="email" type="email" autoComplete="email" required /></label>
+              <label>Message<textarea name="message" rows={4} required /></label>
+              <button type="submit" className="btn btn-primary">Send message</button>
             </form>
           </div>
         </section>
