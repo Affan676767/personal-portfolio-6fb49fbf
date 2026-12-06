@@ -29,7 +29,7 @@ const PROJECTS = [
     note: "",
     tags: ["HTML", "CSS"],
     code: "", // TODO: add GitHub URL
-    demo: "https://navy-glow-creative-portfolio.lovable.app/",
+    demo: "https://affan676767.lovable.app",
   },
 ];
 
