@@ -199,13 +199,28 @@ function Index() {
           <div className="ach-grid">
             <article className="card glass hover-lift reveal">
               <p className="mono label">Certification</p>
-              <h3>Advanced Software Engineering Virtual Internship</h3>
-              <p className="org">Walmart Global Tech USA (Remote)</p>
+              <h3>Claude Code in Action</h3>
+              <p className="org">Claude Academy</p>
             </article>
             <article className="card glass hover-lift reveal d1">
               <p className="mono label">Certification</p>
-              <h3>Software Engineering Virtual Internship</h3>
-              <p className="org">J.P. Morgan Chase &amp; Co. (Remote)</p>
+              <h3>Data Analytics</h3>
+              <p className="org">Deloitte</p>
+            </article>
+            <article className="card glass hover-lift reveal d2">
+              <p className="mono label">Certification</p>
+              <h3>GenAI Powered Data Analytics</h3>
+              <p className="org">Tata</p>
+            </article>
+            <article className="card glass hover-lift reveal">
+              <p className="mono label">Certification</p>
+              <h3>Advanced Software Engineering</h3>
+              <p className="org">Walmart Global Tech</p>
+            </article>
+            <article className="card glass hover-lift reveal d1">
+              <p className="mono label">Certification</p>
+              <h3>Introduction to Cybersecurity</h3>
+              <p className="org">Commonwealth Bank</p>
             </article>
             <article className="card glass hover-lift reveal d2 ach-hl">
               <p className="mono label">Achievement</p>
