@@ -8,7 +8,7 @@ A space for my projects, skills, internships, and achievements.
 
 **[🌐 Visit My Live Portfolio](https://affan676767.lovable.app)**
 
-[GitHub](https://github.com/Affan676767) · [LinkedIn](https://www.linkedin.com/in/mohammed-affan-a092b3411) · [Email](mailto:affanmohammad7744@gmail.com)
+[GitHub](https://github.com/Affan676767) · [Email](mailto:affanmohammad7744@gmail.com)
 
 </div>
 
@@ -39,7 +39,7 @@ I'm Shaik Mohammed Affan, a BCA Computer Science student in Tirupati, Andhra Pra
 - **Education** — BCA Computer Science, Sri Vidhyanikethan Degree College / Mohan Babu University.
 - **Certifications & Achievement** — virtual internships and science fair recognition.
 - **Résumé** — a downloadable PDF from the website.
-- **Contact** — email, GitHub, and LinkedIn links.
+- **Contact** — email and GitHub links.
 
 ## 🛠️ Website Stack
 
@@ -76,7 +76,6 @@ public/resume.pdf     Downloadable résumé
 
 - **Email:** [affanmohammad7744@gmail.com](mailto:affanmohammad7744@gmail.com)
 - **GitHub:** [Affan676767](https://github.com/Affan676767)
-- **LinkedIn:** [Mohammed Affan](https://www.linkedin.com/in/mohammed-affan-a092b3411)
 
 ---
 

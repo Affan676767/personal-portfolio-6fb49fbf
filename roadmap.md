@@ -1,4 +1,6 @@
 # Roadmap
+- [x] Remove the LinkedIn link from the portfolio and GitHub README
+- [ ] Verify the LinkedIn removal reaches GitHub through Git sync
 - [x] Improve portfolio README and add the live website link on GitHub — verified in personal-portfolio-6fb49fbf
 - [x] Push code to GitHub (Affan676767) — portfolio repo exists and README update verified
 - [x] Publish the site as affan676767.lovable.app — old site unpublished by user, publish requested

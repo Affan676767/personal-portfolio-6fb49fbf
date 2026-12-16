@@ -11,7 +11,6 @@ import { createFileRoute } from "@tanstack/react-router";
 
 const SOCIALS = [
   { label: "GitHub", href: "https://github.com/Affan676767" },
-  { label: "LinkedIn", href: "https://www.linkedin.com/in/mohammed-affan-a092b3411" },
 ];
 
 const PROJECTS = [
