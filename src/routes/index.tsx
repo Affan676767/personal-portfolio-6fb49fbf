@@ -34,7 +34,7 @@ const PROJECTS = [
 ];
 
 const SKILLS = [
-  { group: "Programming & Data", items: ["Python (core)", "SQL (MySQL)", "NumPy", "Pandas"] },
+  { group: "Programming & Data", items: ["Python", "SQL (MySQL)", "NumPy", "Pandas"] },
   { group: "Data Structures & Algorithms", items: ["Linear search", "Binary search", "Sorting (basic)"] },
   { group: "Web", items: ["HTML (basic)", "CSS (basic)"] },
   { group: "Tools", items: ["GitHub", "VS Code", "MySQL Workbench", "MS Office (basic)"] },
@@ -98,7 +98,8 @@ function Index() {
           <div className="cta reveal d4">
             <a href="#projects" className="btn btn-primary">Explore My Work</a>
             <a href="#contact" className="btn btn-ghost">Contact Me</a>
-            <a href="/resume.pdf" download="Shaik_Mohammed_Affan_Resume.pdf" className="btn btn-link">Download Resume ↓</a>
+            <a href="/resume.pdf" download="Shaik_Mohammed_Affan_Resume.pdf" target="_blank" rel="noopener noreferrer" className="btn btn-link">Download Resume ↓</a>
+            <a href="https://affan676767.lovable.app/resume.pdf" target="_blank" rel="noopener noreferrer" className="btn btn-link">Open Resume ↗</a>
           </div>
           <p className="mono loc reveal d4">◉ Tirupati, Andhra Pradesh, India</p>
           <div className="term glass reveal d3" aria-hidden="true">
